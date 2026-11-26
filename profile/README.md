@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Stratis. L’agence digitale du secteur public depuis toujours, et pour longtemps encore. L’action publique nous rassemble, vos défis nous engagent.">
+  <img src="./assets/banner-light.svg" width="100%" alt="Stratis. L’agence digitale du secteur public. L’action publique nous rassemble, vos défis nous engagent.">
 </picture>
 
 Stratis est une agence digitale française indépendante, au service du secteur public depuis 1999.
@@ -17,7 +17,7 @@ Nous concevons et maintenons des sites web, des intranets, des applications mobi
 ![Drupal](https://img.shields.io/badge/Drupal-363636?style=for-the-badge&logo=drupal&logoColor=white)
 ![TYPO3](https://img.shields.io/badge/TYPO3-363636?style=for-the-badge&logo=typo3&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-363636?style=for-the-badge&logo=symfony&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-363636?style=for-the-badge&logo=php&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-363636?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-363636?style=for-the-badge&logo=flutter&logoColor=white)
 
 ## Liens
